@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git config *)",
+      "Bash(python db/init.py)",
+      "Bash(python -c \"import sys; sys.path.insert\\(0, '.'\\); from db.init import init_database; init_database\\(\\)\")",
+      "Bash(python test_ingestion.py)",
+      "Bash(python test_embeddings.py)",
+      "Bash(python test_linking.py)",
+      "Bash(python test_storage.py)",
+      "Bash(python test_export.py)",
+      "Bash(rm -rf data/ exports/)",
+      "Bash(python -m cli.main ingest sample_data --clear)",
+      "Bash(python -m cli.main status)"
+    ]
+  }
+}
