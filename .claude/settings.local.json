@@ -11,7 +11,9 @@
       "Bash(python test_export.py)",
       "Bash(rm -rf data/ exports/)",
       "Bash(python -m cli.main ingest sample_data --clear)",
-      "Bash(python -m cli.main status)"
+      "Bash(python -m cli.main status)",
+      "Bash(timeout 5 python web/app.py)",
+      "Bash(python -c \"import sys; sys.path.insert\\(0, '.'\\); from web.app import app; print\\('Flask app initialized successfully'\\); print\\(f'Routes: {[str\\(rule\\) for rule in app.url_map.iter_rules\\(\\)]}'\\)\")"
     ]
   }
 }
